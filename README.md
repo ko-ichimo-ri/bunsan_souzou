@@ -87,6 +87,7 @@ Git に慣れていない人にも伝わるよう、Git の用語ではなく次
 | [docs/research/](docs/research/) | 調査レポート（先行事例） |
 | [docs/decisions/](docs/decisions/) | 設計判断の記録（技術選定など） |
 | [docs/guides/rust.md](docs/guides/rust.md) | Rust 技術ガイド |
+| [docs/guides/ai-collaboration.md](docs/guides/ai-collaboration.md) | AI との協力についての共通認識 |
 | [AGENTS.md](AGENTS.md) | 開発に参加する人間・AI 向けの作業ルール |
 | [docs/troubles/](docs/troubles/) | トラブル事例集 |
 
